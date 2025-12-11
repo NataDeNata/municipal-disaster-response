@@ -1,0 +1,17 @@
+<div class="evac-status">
+  <h3>Evacuation Centers</h3>
+  <div>
+    <label>Center Name: <input [(ngModel)]="newCenterName" /></label>
+    <label>Barangay: <input [(ngModel)]="newBarangay" /></label>
+    <label>Capacity: <input type="number" [(ngModel)]="newCapacity" /></label>
+    <button (click)="addCenter()">Add Center</button>
+  </div>
+  <ul>
+    <li *ngFor="let c of centers">
+      <strong>{{c.centerName}}</strong> - {{c.barangay}} - {{c.currentPopulation ?? 0}} / {{c.capacity ?? 0}} ({{c.status ?? 'Open'}})
+      <button (click)="updatePopulation(c, 1)">+1</button>
+      <button (click)="updatePopulation(c, -1)">-1</button>
+      <button (click)="closeCenter(c)">Close</button>
+    </li>
+  </ul>
+</div>

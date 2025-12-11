@@ -1,0 +1,19 @@
+<div class="relief-distribution">
+  <h3>Relief Distribution</h3>
+  <div>
+    <label>Date: <input type="date" [(ngModel)]="date" /></label>
+    <label>Barangay: <input [(ngModel)]="barangay" /></label>
+    <label>Number of Families: <input type="number" [(ngModel)]="numberOfFamilies" /></label>
+    <label>Relief Items: <input [(ngModel)]="reliefItems" placeholder="e.g., rice, canned goods" /></label>
+    <label>Distributed By: <input [(ngModel)]="distributedBy" /></label>
+    <button (click)="addOrUpdate()">{{editingId ? 'Update' : 'Add'}}</button>
+    <button (click)="resetForm()" *ngIf="editingId">Cancel</button>
+  </div>
+  <ul>
+    <li *ngFor="let d of distributions">
+      <strong>{{d.date}}</strong> - {{d.barangay}} - {{d.numberOfFamilies}} families - {{d.reliefItems}} (by {{d.distributedBy}})
+      <button (click)="editDistribution(d)">Edit</button>
+      <button (click)="removeDistribution(d.id)">Remove</button>
+    </li>
+  </ul>
+</div>

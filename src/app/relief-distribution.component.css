@@ -1,0 +1,39 @@
+.relief-distribution {
+  border: 1px solid #ddd;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 6px;
+  background: #f9f9f9;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+.relief-distribution h3 {
+  margin-top: 0;
+  background-color: black;
+  padding: 20px;
+  color: #adcef0;
+}
+.relief-distribution label {
+  display: inline-block;
+  margin-right: 8px;
+}
+.relief-distribution input {
+  margin-left: 6px;
+}
+.relief-distribution button {
+  margin-left: 8px;
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.relief-distribution ul {
+  list-style-type: none;
+  margin-top: 10px;
+  padding-left: 18px;
+}
+.relief-distribution li {
+  margin-bottom: 6px;
+}

@@ -1,0 +1,26 @@
+<div class="incident-reports">
+  <h3>Incident Reports</h3>
+  <div>
+    <label>Date: <input type="date" [(ngModel)]="newDate" /></label>
+    <label>Location: <input [(ngModel)]="newLocation" /></label>
+    <label>Type: <input [(ngModel)]="newType" /></label>
+    <label>Damage Level:
+      <select [(ngModel)]="newDamageLevel">
+        <option>None</option>
+        <option>Minor</option>
+        <option>Moderate</option>
+        <option>Severe</option>
+      </select>
+    </label>
+    <label>Remarks: <input [(ngModel)]="newRemarks" /></label>
+    <button (click)="addReport()">Add Report</button>
+  </div>
+  <ul>
+    <li *ngFor="let r of reports">
+      {{r.date}} - {{r.location}} - {{r.type}} - {{r.damageLevel}} <br />
+      <em>{{r.remarks}}</em>
+      <br />
+      <button (click)="removeReport(r.id)">Remove</button>
+    </li>
+  </ul>
+</div>

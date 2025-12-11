@@ -1,0 +1,40 @@
+.incident-reports {
+  border: 1px solid #eee;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 6px;
+  background: #ffffff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+.incident-reports h3 {
+  margin-top: 0;
+  padding: 20px;
+  background-color: rgb(0, 0, 0);
+  color: #f35555;
+}
+.incident-reports label {
+  display: inline-block;
+  margin-right: 8px;
+}
+.incident-reports input,
+.incident-reports select {
+  margin-left: 6px;
+}
+.incident-reports button {
+  margin-left: 8px;
+  background: #b71c1c;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.incident-reports ul {
+  margin-top: 10px;
+  padding-left: 18px;
+  list-style-type: none;
+}
+.incident-reports li {
+  margin-bottom: 8px;
+}

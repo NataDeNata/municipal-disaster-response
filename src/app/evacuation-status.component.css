@@ -1,0 +1,41 @@
+.evac-status {
+  border: 1px solid #e0e0e0;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 6px;
+  background: #fafafa;
+  font-family: Arial, sans-serif;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+.evac-status h3 {
+  margin-top: 0;
+  background-color: black;
+  padding: 20px;
+  color: #78adfd;
+}
+.evac-status label {
+  display: inline-block;
+  margin-right: 8px;
+}
+.evac-status input {
+  margin-left: 6px;
+}
+.evac-status button {
+  margin-left: 6px;
+  background: #0d47a1;
+  color: #fff;
+  border: none;
+  padding: 6px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.evac-status ul {
+  margin-top: 10px;
+  padding-left: 18px;
+  list-style-type: none;
+}
+.evac-status li {
+  margin-bottom: 6px;
+}
